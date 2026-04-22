@@ -1,0 +1,6 @@
+{
+  "name": "DXF ASCII Analyzer",
+  "description": "A tool to parse DXF files, extract detailed CAD entity information into structured ASCII/JSON, and visualize the drawing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
